@@ -1,0 +1,712 @@
+/* ==========================================
+   1. CONFIGURACIÓN GENERAL Y RESETS
+   ========================================== */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: 'Poppins', sans-serif;
+    color: #111111;
+    background-color: #ffffff;
+    line-height: 1.4;
+}
+
+img {
+    width: 100%;
+    height: auto;
+    display: block;
+}
+
+a {
+    text-decoration: none;
+    color: inherit;
+}
+
+/* Contenedor principal */
+.contenedor-restringido {
+    max-width: 1140px;
+    margin: 0 auto;
+    padding: 0 15px;
+}
+
+/* Colores e Identidad */
+.destacado-azul, .destacado-celeste {
+    color: #008cd2;
+    font-weight: 700;
+}
+
+.autor-nota {
+    font-size: 11px;
+    color: #718096;
+    margin-top: 4px;
+    font-weight: 600;
+}
+
+/* Utilidades de visibilidad */
+.only-mobile {
+    display: none !important;
+}
+
+/* ==========================================
+   2. CABECERA (HEADER & NAV)
+   ========================================== */
+.header-principal {
+    background-color: #008cd2;
+    padding: 10px 0;
+    color: #ffffff;
+}
+
+.flex-header {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+.logo-portal img {
+    max-width: 110px;
+    height: auto;
+}
+
+/* Hamburguesa Mobile */
+.menu-hamburguesa {
+    display: flex;
+    flex-direction: column;
+    gap: 4px;
+    cursor: pointer;
+}
+
+.menu-hamburguesa span {
+    width: 20px;
+    height: 2px;
+    background-color: #ffffff;
+}
+
+.botones-header {
+    display: flex;
+    gap: 10px;
+}
+
+.btn-ingresar {
+    border: 1px solid #ffffff;
+    padding: 6px 14px;
+    border-radius: 4px;
+    font-size: 12px;
+    font-weight: 600;
+}
+
+.btn-reportar {
+    background-color: #ffcc00;
+    color: #000000;
+    padding: 6px 14px;
+    border-radius: 4px;
+    font-size: 12px;
+    font-weight: 700;
+}
+
+/* Barra navegación PC */
+.nav-secciones {
+    background-color: #007bbd;
+    padding: 10px 0;
+    font-size: 13px;
+    font-weight: 600;
+}
+
+.flex-secciones {
+    display: flex;
+    justify-content: space-between;
+}
+
+.flex-secciones a {
+    color: rgba(255, 255, 255, 0.9);
+}
+
+.zona-link {
+    font-weight: 700;
+}
+
+.zona-link::after {
+    content: ' ∨';
+    font-size: 10px;
+}
+
+/* Temas del día */
+.temas-dia {
+    border-bottom: 1px solid #edf2f7;
+    padding: 12px 0;
+    font-size: 12px;
+}
+
+.flex-temas {
+    display: flex;
+    align-items: center;
+    gap: 12px;
+}
+
+.titulo-temas {
+    font-weight: 700;
+    color: #2d3748;
+}
+
+.lista-temas {
+    display: flex;
+    gap: 12px;
+    color: #4a5568;
+    overflow-x: auto; /* Permite scroll horizontal si son muchos en mobile */
+    white-space: nowrap;
+}
+
+/* ==========================================
+   3. ESTRUCTURA HOME - DISEÑO DESKTOP (PC)
+   ========================================== */
+.bloque-portada, .bloque-tres-columnas, .bloque-fila-triple, .bloque-mas-recientes-v2, .bloque-banner-ancho {
+    padding: 25px 0;
+    border-bottom: 1px solid #edf2f7;
+}
+
+/* Grilla Portada (Indio + 2 laterales) */
+.grilla-principal {
+    display: grid;
+    grid-template-columns: 2fr 1fr;
+    gap: 30px;
+}
+
+/* Nota grande del Indio en PC */
+.nota-principal .caja-foto-principal {
+    position: relative;
+    border-radius: 6px;
+    overflow: hidden;
+}
+
+.nota-principal .texto-sobre-foto {
+    position: absolute;
+    bottom: 0;
+    left: 0;
+    width: 100%;
+    padding: 40px 20px 20px 20px;
+    background: linear-gradient(0deg, rgba(0,0,0,0.85) 0%, rgba(0,0,0,0) 100%);
+    color: #ffffff;
+}
+
+.nota-principal .titular-grande {
+    font-size: 26px;
+    font-weight: 700;
+    line-height: 1.2;
+}
+
+/* Lateral Derecha e Inferiores en PC */
+.columna-secundaria, .col-izquierda-notas {
+    display: flex;
+    flex-direction: column;
+    gap: 20px;
+}
+
+.tarjeta-secundaria {
+    display: block;
+}
+
+.tarjeta-secundaria img {
+    border-radius: 6px;
+    margin-bottom: 8px;
+}
+
+.tarjeta-secundaria .titular-corto {
+    font-size: 14px;
+    font-weight: 700;
+    line-height: 1.3;
+}
+
+/* Grilla de 3 Columnas de la Protesta */
+.grilla-tres-columnas {
+    display: grid;
+    grid-template-columns: 1fr 1.8fr 1.2fr;
+    gap: 30px;
+}
+
+.nota-central-protesta img {
+    border-radius: 6px;
+    margin-bottom: 12px;
+}
+
+.nota-central-protesta .titular-mediano {
+    font-size: 22px;
+    font-weight: 700;
+    line-height: 1.25;
+    margin-bottom: 8px;
+}
+
+.nota-central-protesta .bajada-nota {
+    font-size: 13.5px;
+    color: #4a5568;
+    margin-bottom: 6px;
+}
+
+/* Últimas noticias (Cronológico) */
+.col-ultimas-noticias {
+    border-left: 1px solid #e2e8f0;
+    padding-left: 20px;
+}
+
+.titulo-ultimas {
+    font-size: 14px;
+    text-transform: uppercase;
+    color: #00a8e8;
+    margin-bottom: 15px;
+    font-weight: 700;
+}
+
+.lista-cronologica {
+    display: flex;
+    flex-direction: column;
+    gap: 15px;
+}
+
+.item-cronologico {
+    padding-bottom: 12px;
+    border-bottom: 1px dashed #e2e8f0;
+}
+
+.item-cronologico:last-child {
+    border-bottom: none;
+}
+
+.hora-nota {
+    font-size: 11px;
+    color: #00a8e8;
+    font-weight: 700;
+}
+
+.texto-cronologico {
+    font-size: 12.5px;
+    font-weight: 600;
+    margin-top: 2px;
+}
+
+/* Grillas de 3 columnas iguales */
+.grilla-tres-iguales {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 25px;
+}
+
+.titulo-divisor-linea {
+    font-size: 18px;
+    font-weight: 700;
+    margin-bottom: 20px;
+    border-bottom: 2px solid #1a202c;
+    padding-bottom: 4px;
+}
+
+.height-banner img {
+    border-radius: 6px;
+}
+
+/* ==========================================
+   4. FOOTER EN DEGRADÉ
+   ========================================== */
+.footer-principal {
+    background: linear-gradient(180deg, #00a8e8 0%, #005b8c 100%);
+    color: #ffffff;
+    padding: 40px 0 20px 0;
+    font-size: 12px;
+}
+
+.grilla-footer {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr) 1.5fr;
+    gap: 30px;
+    padding-bottom: 30px;
+    border-bottom: 1px solid rgba(255, 255, 255, 0.15);
+}
+
+.col-footer-links h4 {
+    font-size: 13px;
+    font-weight: 700;
+    margin-bottom: 15px;
+    text-transform: uppercase;
+}
+
+.col-footer-links a {
+    display: block;
+    color: rgba(255, 255, 255, 0.85);
+    margin-bottom: 8px;
+}
+
+.sub-links-footer {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 5px 10px;
+}
+
+.col-footer-derecha {
+    display: flex;
+    flex-direction: column;
+    align-items: flex-end;
+    justify-content: space-between;
+}
+
+.logo-footer {
+    max-width: 150px;
+    filter: brightness(0) invert(1);
+}
+
+.iconos-redes {
+    display: flex;
+    gap: 8px;
+    margin-top: 10px;
+}
+
+.icono-social {
+    font-size: 10px;
+    background: rgba(255, 255, 255, 0.15);
+    padding: 4px 8px;
+    border-radius: 3px;
+}
+
+/* Linea intermedia de logotipos de asociaciones */
+.linea-logos-organizaciones {
+    display: flex;
+    justify-content: center;
+    align-items: center; /* Centra los logos verticalmente si tienen alturas distintas */
+    gap: 50px;           /* Separación entre cada logotipo */
+    padding: 25px 0;
+    border-bottom: 1px solid rgba(255, 255, 255, 0.15);
+}
+
+/* Estilo específico para las imágenes de los logos institucionales */
+.linea-logos-organizaciones img {
+    height: 35px;        /* Altura fija para que queden todos parejos */
+    width: auto;         /* Deja que el ancho se adapte proporcionalmente y no se deformen */
+    max-width: 120px;    /* Limita el ancho máximo por si alguno es muy largo */
+    filter: brightness(0) invert(1); /* Los vuelve completamente blancos para que combinen con el diseño */
+    opacity: 0.7;        /* Opacidad sutil como se usa en los portales de noticias */
+    transition: opacity 0.2s ease;
+}
+
+/* Efecto opcional: cuando pasás el mouse por arriba, brillan un poco más */
+.linea-logos-organizaciones img:hover {
+    opacity: 1;
+}
+
+.copyright-footer {
+    padding-top: 20px;
+    text-align: center;
+    color: rgba(255, 255, 255, 0.7);
+    line-height: 1.6;
+}
+
+.reserva-derechos {
+    margin-top: 4px;
+    color: rgba(255, 255, 255, 0.4);
+}
+
+/* ===================================================
+   REPARACIÓN DE MAQUETA INTERNA (INTERNACIONAL)
+   =================================================== */
+
+/* Forzar que las imágenes ocupen el ancho de su contenedor y no se desparramen */
+.nota-header-destacada img,
+.tarjeta-ademas img,
+.imagen-interna-bloque img,
+.tarjeta-secundaria-nota img {
+    width: 100%;
+    display: block;
+    height: auto;
+    object-fit: cover;
+}
+
+/* Encajonar el contenedor central para que tenga márgenes elegantes en PC */
+.contenedor-restringido-nota {
+    max-width: 960px; /* Tamaño ideal para lectura con aire a los costados */
+    margin: 40px auto; /* Centra el bloque entero en la pantalla */
+    padding: 0 20px;
+    font-family: 'Poppins', sans-serif;
+}
+
+/* Volver a posicionar el texto blanco DEBAJO de la foto principal con fondo negro */
+.nota-header-destacada {
+    position: relative;
+    width: 100%;
+    background-color: #000000; /* Fondo de seguridad por si la foto tarda en cargar */
+    overflow: hidden;
+    border-radius: 4px;
+}
+
+/* La caja de texto flotando sobre la base de la imagen */
+.gradiente-sobre-nota {
+    position: absolute;
+    bottom: 0;
+    left: 0;
+    width: 100%;
+    box-sizing: border-box;
+    padding: 80px 30px 25px 30px;
+    background: linear-gradient(0deg, rgba(0, 0, 0, 0.9) 0%, rgba(0, 0, 0, 0.4) 60%, rgba(0, 0, 0, 0) 100%);
+    color: #ffffff;
+    z-index: 2;
+}
+
+.titular-nota-interna {
+    font-size: 28px;
+    font-weight: 700;
+    line-height: 1.2;
+    margin: 0 0 10px 0;
+    color: #ffffff;
+}
+
+.bajada-nota-interna {
+    font-size: 15px;
+    line-height: 1.4;
+    color: #e2e8f0;
+    margin: 0 0 10px 0;
+}
+
+/* --- GRILLAS (Poner una tarjeta al lado de la otra) --- */
+
+/* Módulo "Leer además" */
+.grilla-leer-ademas {
+    display: grid;
+    grid-template-columns: 1fr 1fr; /* Dos columnas iguales */
+    gap: 25px;
+    margin-top: 15px;
+}
+
+/* Módulo inferior "Más recientes" */
+.grilla-tres-iguales-nota {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr); /* Tres columnas iguales */
+    gap: 20px;
+    margin-top: 15px;
+}
+
+/* Ajustes de tamaño para las fotos de las grillas */
+.tarjeta-ademas img {
+    height: 220px;
+}
+
+.tarjeta-secundaria-nota img {
+    height: 150px;
+}
+
+/* Estilo para los títulos de las grillas secundarias */
+.tarjeta-ademas h4,
+.tarjeta-secundaria-nota h4 {
+    font-size: 14px;
+    font-weight: 700;
+    line-height: 1.3;
+    margin-top: 10px;
+    margin-bottom: 5px;
+    color: #1a202c;
+}
+
+/* ===================================================
+   BLOQUE DE COMENTARIOS SELECCIONES (image_0c0a23.png)
+   =================================================== */
+
+.seccion-comentarios-azul {
+    background-color: #00a8e8;
+    color: #ffffff;
+    border-radius: 4px;
+    padding: 35px 40px;
+    margin: 40px 0;
+    box-sizing: border-box;
+    font-family: 'Poppins', sans-serif;
+}
+
+.cantidad-comentarios {
+    font-size: 20px;
+    font-weight: 700;
+    margin-top: 0;
+    margin-bottom: 25px;
+    color: #000000;
+}
+
+.caja-escribir-comentario {
+    display: flex;
+    align-items: center;
+    gap: 20px;
+    margin-bottom: 40px;
+}
+
+.input-comentario {
+    flex-grow: 1;
+    padding: 12px 20px;
+    border-radius: 6px;
+    border: none;
+    font-size: 14px;
+    outline: none;
+    background-color: #ffffff;
+}
+
+.comentario-item {
+    display: flex;
+    align-items: flex-start;
+    gap: 20px;
+    margin-bottom: 35px;
+}
+
+.avatar-comentario {
+    width: 45px;
+    height: 45px;
+    flex-shrink: 0;
+}
+
+.avatar-comentario img {
+    width: 100%;
+    height: 100%;
+    object-fit: contain;
+    display: block;
+}
+
+.contenido-comentario {
+    flex-grow: 1;
+}
+
+.nombre-usuario-fake {
+    font-size: 14px;
+    font-weight: 600;
+    display: block;
+    color: #ffffff;
+    margin-bottom: 5px;
+}
+
+.lineas-comentario-fake span {
+    display: block;
+    height: 6px;
+    background: rgba(255, 255, 255, 0.45);
+    border-radius: 3px;
+    margin-top: 6px;
+}
+
+.comentario-item:nth-child(odd) .lineas-comentario-fake span:first-child { width: 100px; }
+.comentario-item:nth-child(odd) .lineas-comentario-fake span:last-child { width: 60px; }
+
+.comentario-item:nth-child(even) .lineas-comentario-fake span:first-child { width: 90px; }
+.comentario-item:nth-child(even) .lineas-comentario-fake span:last-child { width: 75px; }
+
+.reacciones-comentario {
+    margin-top: 12px;
+    display: flex;
+    gap: 15px;
+    align-items: center;
+}
+
+.btn-reaccion {
+    width: 18px;
+    height: auto;
+    display: block;
+    cursor: pointer;
+}
+
+/* ==========================================
+   8. RESPONSIVE COMPLETO (MOBILE EXACTO)
+   ========================================== */
+@media (max-width: 768px) {
+    
+    .only-pc {
+        display: none !important;
+    }
+    .only-mobile {
+        display: block !important;
+    }
+
+    /* Ajuste de contenedores para pantallas chicas */
+    .contenedor-restringido {
+        padding: 0 12px;
+    }
+
+    /* Reset de grillas a bloques verticales simples */
+    .grilla-principal, .grilla-tres-columnas, .grilla-tres-iguales {
+        display: flex;
+        flex-direction: column;
+        gap: 15px;
+    }
+
+    /* ------------------------------------------
+       ¡ACÁ VA LA REPARACIÓN DE LA PORTADA!
+       ------------------------------------------ */
+    .nota-principal .caja-foto-principal {
+        position: relative;
+        width: 100%;
+        height: 520px; /* Altura vertical como en image_0d587f.png */
+        overflow: hidden;
+    }
+
+    .nota-principal .caja-foto-principal img {
+        width: 100%;
+        height: 100%;
+        object-fit: cover; /* Para que la foto no se aplaste */
+    }
+
+    .nota-principal .texto-sobre-foto {
+        position: absolute;
+        bottom: 0;
+        left: 0;
+        width: 100%;
+        padding: 60px 20px 30px 20px;
+        background: linear-gradient(0deg, rgba(0, 0, 0, 0.9) 0%, rgba(0, 0, 0, 0.4) 50%, rgba(0, 0, 0, 0) 100%);
+        color: #ffffff !important; /* Forzamos texto blanco en mobile */
+        z-index: 2;
+    }
+
+    .nota-principal .titular-grande {
+        font-size: 24px;
+        font-weight: 700;
+        line-height: 1.2;
+        color: #ffffff;
+    }
+    
+    /* ------------------------------------------
+       Resto de los ajustes para las tarjetas de abajo
+       ------------------------------------------ */
+    .titulo-bloque-mobile {
+        font-size: 15px;
+        text-transform: uppercase;
+        color: #008cd2;
+        font-weight: 700;
+        border-bottom: 2px solid #008cd2;
+        padding-bottom: 4px;
+        margin-top: 10px;
+        margin-bottom: 5px;
+    }
+
+    .columna-secundaria .tarjeta-secundaria,
+    .col-izquierda-notas .tarjeta-secundaria,
+    .grilla-tres-iguales .tarjeta-secundaria {
+        display: flex;
+        align-items: flex-start;
+        gap: 12px;
+        padding-bottom: 12px;
+        border-bottom: 1px solid #f0f4f8;
+    }
+
+    .tarjeta-secundaria img {
+        width: 100px !important;
+        height: 70px !important;
+        object-fit: cover;
+        border-radius: 4px;
+        margin-bottom: 0;
+        flex-shrink: 0;
+    }
+
+    .tarjeta-secundaria .titular-corto {
+        font-size: 13px;
+        font-weight: 600;
+        line-height: 1.3;
+        margin-top: 0;
+    }
+
+    .nota-central-protesta .titular-mediano {
+        font-size: 17px;
+        margin: 8px 0;
+    }
+
+    .col-ultimas-noticias {
+        border-left: none;
+        padding-left: 0;
+        border-top: 2px solid #00a8e8;
+        padding-top: 15px;
+        margin-top: 10px;
+    }
+}

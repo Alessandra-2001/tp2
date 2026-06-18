@@ -1,0 +1,223 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Internacional - 0221</title>
+    <!-- Vinculamos el MISMO archivo CSS que ya limpia y da estilos a todo -->
+    <link rel="stylesheet" href="style.css">
+    <!-- Fuente Poppins -->
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;600;700&display=swap" rel="stylesheet">
+</head>
+<body>
+
+    <!-- ==========================================
+       1. HEADER (REUTILIZADO DE TU HOME)
+       ========================================== -->
+    <header class="header-principal">
+        <div class="contenedor-restringido flex-header">
+            <div class="menu-hamburguesa">
+                <span></span>
+                <span></span>
+                <span></span>
+            </div>
+            <div class="logo-portal">
+                <!-- Volvemos a la home si tocan el logo -->
+                <a href="index.html"><img src="0221.png" alt="0221.com.ar"></a>
+            </div>
+            <div class="botones-header">
+                <a href="#" class="btn-ingresar">Ingresar</a>
+                <a href="#" class="btn-reportar">Reportar hecho</a>
+            </div>
+        </div>
+    </header>
+
+    <!-- BARRA DE SECCIONES -->
+    <nav class="nav-secciones">
+        <div class="contenedor-restringido flex-secciones">
+            <a href="#">Mi zona</a>
+            <a href="#">Policiales</a>
+            <a href="#">Nacional</a>
+            <a href="#">Universidad</a>
+            <a href="#">Deportes</a>
+            <!-- El link activo de la sección donde estamos -->
+            <a href="internacional.html" class="zona-link" style="color: #ffffff; font-weight: 700;">Internacional</a>
+            <a href="#">Entretenimiento</a>
+        </div>
+    </nav>
+
+    <!-- ==========================================
+       2. CONTENIDO ESPECÍFICO DE INTERNACIONAL
+       ========================================== -->
+    <main class="contenedor-restringido-nota">
+        
+        <!-- Cabecera de la Nota -->
+        <section class="nota-header-destacada">
+            <img src="trump.png" alt="Donald Trump">
+            <div class="gradiente-sobre-nota">
+                <h1 class="titular-nota-interna"><span class="celeste-subrayado">“Hasta una transición”.</span> Donald Trump dijo que gobernará Venezuela tras la detención de Nicolás Maduro</h1>
+                <p class="bajada-nota-interna">Donald Trump aseguró que tomarán el control de Venezuela hasta una transición y descartó la posibilidad de que asuma Corina Machado.</p>
+                <p class="autor-nota-interna">Por <strong>0221</strong></p>
+            </div>
+        </section>
+
+        <!-- Cuerpo del Artículo -->
+        <article class="cuerpo-articulo-nota">
+            <p>El presidente de <u>Estados Unidos</u>, <u>Donald Trump</u>, aseguró que gobernará <u>Venezuela</u> tras la detención de <u>Nicolás Maduro</u>. Al mismo tiempo, celebró la operación y sostuvo que su país asumirá el control hasta que se concrete una transición política. El anuncio incluuyó advertencias sobre nuevos ataques y la promesa de reconstruir sectores estratégicos.</p>
+            
+            <p>Trump definió la captura como un "ataque espectacular que no se veía desde la Segunda Guerra Mundial" y remarcó que el dominio de Estados Unidos en el hemisferio sur resulta central. También aseguró que Maduro y su esposa enfrentarán la Justicia por delitos cometidos durante su gestión.</p>
+
+            <!-- Bloque "Leer además" -->
+            <div class="modulo-leer-ademas">
+                <h3 class="titulo-leer-ademas">Leer además</h3>
+                <div class="grilla-leer-ademas">
+                    <div class="tarjeta-ademas">
+                        <img src="maduro.png" alt="Fuerzas Armadas">
+                        <h4><span class="color-seccion">“Un cobarde secuestro”.</span> Las Fuerzas Armadas de Venezuela le exigieron a Estados Unidos que libre a Nicolas Maduro</h4>
+                        <p class="autor-mini">Por <strong>0221</strong></p>
+                    </div>
+                    <div class="tarjeta-ademas">
+                        <img src="iran.png" alt="Irán">
+                        <h4><span class="color-seccion">Tensión.</span> Irán no tomó una “decisión final” sobre el acuerdo con Estados Unidos que Donald Trump quiere firmar pronto</h4>
+                        <p class="autor-mini">Por <strong>0221</strong></p>
+                    </div>
+                </div>
+            </div>
+
+            <p>En ese marco, Trump anticipó una posible escalada al señalar: "Estamos listos para un segundo ataque". A la vez, indicó que Estados Unidos invertirá millones para reconstruir la industria petrolera y sostuvo que empresas energéticas norteamericanas ingresarán al país caribeño.</p>
+            
+            <p>El mandatario confirmó que "el dictador Maduro no está más en Venezuela" y que será juzgado en Nueva York. Además, sostuvo que la capacidad militar venezolana quedó inutilizable y afirmó que la operación fortaleció la seguridad nacional estadounidense.</p>
+
+            <div class="imagen-interna-bloque">
+                <img src="trumpmedio.png" alt="Trump hablando">
+            </div>
+
+            <p>Las declaraciones llegaron tras un mensaje de Machado en redes sociales en el que llamó a la movilización ciudadana y afirmó que Edmundo González Urrutia debía asumir como "legítimo presidente de Venezuela" luego de la captura de Maduro.</p>
+            
+            <p>Por otra parte, Trump admitió que "este ataque pudo haber salido mal", aunque se mostró convencido del resultado. En su mensaje, recordó que Maduro ocupó el poder tras la muerte de Hugo Chávez en 2013 y reforzó la idea de una administración transitoria estadounidense.</p>
+        </article>
+
+       ¡Buenísimo! Vamos a cambiar los emojis genéricos por las imágenes reales de tu carpeta de proyecto (icon.png, mg.png y mg2.png).
+
+Para que queden con el tamaño justo y bien alineadas como en la maqueta original, hacemos el cambio en ambos archivos.
+
+Paso 1: Actualizar el HTML (internacional.html)
+Buscá de nuevo el bloque de la sección de comentarios y reemplazalo por este, donde cambiamos los textos de los avatares y las manitos por etiquetas <img>:
+
+HTML
+    <section class="seccion-comentarios-azul">
+        <h3 class="cantidad-comentarios">4 Comentarios</h3>
+        
+        <div class="caja-escribir-comentario">
+            <div class="avatar-comentario">
+                <img src="icon.png" alt="Usuario">
+            </div>
+            <input type="text" placeholder="Agregar un comentario..." class="input-comentario">
+        </div>
+        
+        <div class="lista-comentarios-usuarios">
+            
+            <div class="comentario-item">
+                <div class="avatar-comentario">
+                    <img src="icon.png" alt="Usuario">
+                </div>
+                <div class="contenido-comentario">
+                    <span class="nombre-usuario-fake">Nombre de Usuario</span>
+                    <div class="lineas-comentario-fake"><span></span><span></span></div>
+                    <div class="reacciones-comentario">
+                        <img src="mg.png" alt="Me gusta" class="btn-reaccion">
+                        <img src="mg2.png" alt="No me gusta" class="btn-reaccion">
+                    </div>
+                </div>
+            </div>
+
+            <div class="comentario-item">
+                <div class="avatar-comentario">
+                    <img src="icon.png" alt="Usuario">
+                </div>
+                <div class="contenido-comentario">
+                    <span class="nombre-usuario-fake">Nombre de Usuario</span>
+                    <div class="lineas-comentario-fake"><span></span><span></span></div>
+                    <div class="reacciones-comentario">
+                        <img src="mg.png" alt="Me gusta" class="btn-reaccion">
+                        <img src="mg2.png" alt="No me gusta" class="btn-reaccion">
+                    </div>
+                </div>
+            </div>
+
+            <div class="comentario-item">
+                <div class="avatar-comentario">
+                    <img src="icon.png" alt="Usuario">
+                </div>
+                <div class="contenido-comentario">
+                    <span class="nombre-usuario-fake">Nombre de Usuario</span>
+                    <div class="lineas-comentario-fake"><span></span><span></span></div>
+                    <div class="reacciones-comentario">
+                        <img src="mg.png" alt="Me gusta" class="btn-reaccion">
+                        <img src="mg2.png" alt="No me gusta" class="btn-reaccion">
+                    </div>
+                </div>
+            </div>
+
+            <div class="comentario-item">
+                <div class="avatar-comentario">
+                    <img src="icon.png" alt="Usuario">
+                </div>
+                <div class="contenido-comentario">
+                    <span class="nombre-usuario-fake">Nombre de Usuario</span>
+                    <div class="lineas-comentario-fake"><span></span><span></span></div>
+                    <div class="reacciones-comentario">
+                        <img src="mg.png" alt="Me gusta" class="btn-reaccion">
+                        <img src="mg2.png" alt="No me gusta" class="btn-reaccion">
+                    </div>
+                </div>
+            </div>
+
+        </div>
+    </section>
+
+        <!-- Sección Inferior "Más recientes" -->
+        <section class="bloque-mas-recientes-v2">
+            <h2 class="titulo-divisor-linea-celeste">Más recientes</h2>
+            <div class="grilla-tres-iguales-nota">
+                <div class="tarjeta-secundaria-nota">
+                    <img src="amazon.png" alt="Amazon">
+                    <h4><span class="color-seccion">Falla global.</span> La explicación de Amazon sobre el apagón que paralizó al mundo digital</h4>
+                    <p class="autor-mini">Por <strong>0221</strong></p>
+                </div>
+                <div class="tarjeta-secundaria-nota">
+                    <img src="falla.png" alt="Cloudflare">
+                    <h4><span class="color-seccion">Falla en Cloudfare.</span> El motivo por el que miles de sitios de internet experimentan microcortes en todo el mundo</h4>
+                    <p class="autor-mini">Por <strong>0221</strong></p>
+                </div>
+                <div class="tarjeta-secundaria-nota">
+                    <img src="medio.png" alt="Mapa">
+                    <h4><span class="color-seccion">Medio ambiente:</span> Calor sin precedentes en Europa e invierno tibio en Australia: la señal que preocupa a los meteorólogos</h4>
+                    <p class="autor-mini">Por <strong>0221</strong></p>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <!-- ==========================================
+       3. FOOTER (REUTILIZADO DE TU HOME CON LOGOS INSTITUCIONALES)
+       ========================================== */ -->
+    <footer class="footer-principal">
+        <div class="contenedor-restringido">
+            <!-- ... Mantené acá la estructura interna de columnas de tu footer original ... -->
+            
+            <!-- Bloque de organizaciones con las imágenes corregidas de la entrega anterior -->
+            <div class="linea-logos-organizaciones">
+                <img src="adepa.png" alt="ADEPA">
+                <img src="aglp.png" alt="AGLP">
+                <img src="dosalcubo.png" alt="Dos Al Cubo">
+            </div>
+            
+            <div class="copyright-footer">
+                <p>© Copyright 0221.com.ar 2026. Todos los derechos reservados.</p>
+            </div>
+        </div>
+    </footer>
+
+</body>
+</html>

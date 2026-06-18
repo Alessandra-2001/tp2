@@ -1,0 +1,313 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>0221.com.ar | El diario de La Plata</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;600;700;800&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <header class="header-principal">
+        <div class="contenedor-restringido flex-header">
+            <div class="menu-hamburguesa only-mobile">
+                <span></span>
+                <span></span>
+                <span></span>
+            </div>
+            
+            <div class="logo-portal">
+                <img src="0221.png" alt="0221.com.ar">
+            </div>
+            
+            <div class="botones-header">
+                <a href="#" class="btn-ingresar">Ingresar</a>
+                <a href="#" class="btn-reportar">Reportar hecho</a>
+            </div>
+        </div>
+    </header>
+
+    <nav class="nav-secciones only-pc">
+        <div class="contenedor-restringido flex-secciones">
+            <a href="#" class="zona-link">Mi zona</a>
+            <a href="#">Policiales</a>
+            <a href="#">Nacional</a>
+            <a href="#">Universidad</a>
+            <a href="#">Deportes</a>
+           <a href="internacional.html">Internacional</a>
+            <a href="#">Entretenimiento</a>
+        </div>
+    </nav>
+
+    <section class="temas-dia">
+        <div class="contenedor-restringido flex-temas">
+            <span class="titulo-temas">Temas del día</span>
+            <div class="lista-temas">
+                <a href="#">Indio Solari</a>
+                <a href="#">Estacionamiento medido</a>
+                <a href="#" class="only-pc">Parque Saavedra</a>
+                <a href="#" class="only-pc">UNLP</a>
+                <a href="#" class="only-pc">Banco Provincia</a>
+            </div>
+        </div>
+    </section>
+
+    <main class="bloque-portada">
+        <div class="contenedor-restringido grilla-principal">
+            
+            <section class="nota-principal">
+                <div class="caja-foto-principal">
+                    <img src="noticia.png" alt="Despedida del Indio Solari">
+                    
+                    <div class="flecha-carrusel izq only-mobile">&lt;</div>
+                    <div class="flecha-carrusel der only-mobile">&gt;</div>
+                    
+                    <div class="puntos-carrusel only-mobile">
+                        <span class="punto activo"></span>
+                        <span class="punto"></span>
+                        <span class="punto"></span>
+                        <span class="punto"></span>
+                    </div>
+
+                    <div class="texto-sobre-foto">
+                        <h1 class="titular-grande">
+                            <span class="destacado-azul">“Hay lugar para todos”.</span> La familia del Indio Solari destacó la emotiva despedida de los fanáticos
+                        </h1>
+                        <p class="autor-nota">Por <strong>0221</strong></p>
+                    </div>
+                </div>
+            </section>
+
+            <aside class="columna-secundaria">
+                
+                <h2 class="titulo-bloque-mobile only-mobile">Más recientes</h2>
+
+                <article class="tarjeta-secundaria">
+                    <div class="foto-secundaria">
+                        <img src="noticia.png" alt="Crecida Río de la Plata">
+                    </div>
+                    <div class="info-secundaria">
+                        <h3 class="titular-corto">
+                            <span class="destacado-azul">Atención.</span> Alertan por una crecida del Río de la Plata cercana a los tres metros
+                        </h3>
+                    </div>
+                </article>
+
+                <article class="tarjeta-secundaria">
+                    <div class="foto-secundaria">
+                        <img src="todaslasfotos.png" alt="Media Maratón La Plata">
+                    </div>
+                    <div class="info-secundaria">
+                        <h3 class="titular-corto">
+                            <span class="destacado-azul">Todas las fotos.</span> Así se vivió la cuarta Media Maratón La Plata en las calles de la ciudad
+                        </h3>
+                    </div>
+                </article>
+            </aside>
+
+        </div>
+    </main>
+    <!-- BLOQUE 2: PROTESTA Y ÚLTIMAS NOTICIAS -->
+    <section class="bloque-tres-columnas">
+        <div class="contenedor-restringido grilla-tres-columnas">
+            
+            <!-- Columna Izquierda: Dos notas chicas (En mobile bajan) -->
+            <div class="col-izquierda-notas">
+                <article class="tarjeta-secundaria">
+                    <img src="informe.png" alt="Canasta alimentaria">
+                    <h3 class="titular-corto">
+                        <span class="destacado-celeste">Informe.</span> La canasta alimentaria de La Plata aumentó 2,1% en mayo y acumuló una suba anual del 32,1%
+                    </h3>
+                </article>
+                <article class="tarjeta-secundaria">
+                    <img src="investigacion.png" alt="Investigación Adorni">
+                    <h3 class="titular-corto">
+                        <span class="destacado-celeste">Investigación en curso.</span> La fiscalía prepara requerimiento para que Adorni justifique bienes y avance la causa
+                    </h3>
+                </article>
+            </div>
+
+            <!-- Columna Central: Nota Destacada Mediana -->
+            <article class="nota-central-protesta">
+                <img src="protesta.png" alt="Protesta Parque Saavedra">
+                <h2 class="titular-mediano">
+                    <span class="destacado-celeste">Protesta.</span> Vecinos de Parque Saavedra marcharon contra los cambios en las calles que se harán con la remodelación
+                </h2>
+                <p class="bajada-nota">
+                    La caminata se realizó este sábado para rechazar el ensanche del Parque Saavedra que implicará una reducción del tránsito y la eliminación de ramblas.
+                </p>
+                <p class="autor-nota">Por <strong>0221</strong></p>
+            </article>
+
+            <!-- Columna Derecha: Módulo Últimas Noticias (Línea de tiempo) -->
+            <aside class="col-ultimas-noticias">
+                <h3 class="titulo-ultimas">Últimas noticias</h3>
+                <div class="lista-cronologica">
+                    <div class="item-cronologico">
+                        <span class="hora-nota">20:44</span>
+                        <p class="texto-cronologico">¿En qué consiste la nueva modalidad de paros que analiza la CGT para profundizar con su plan de lucha?</p>
+                    </div>
+                    <div class="item-cronologico">
+                        <span class="hora-nota">20:34</span>
+                        <p class="texto-cronologico">Alertan por una crecida del Río de la Plata cercana a los tres metros</p>
+                    </div>
+                    <div class="item-cronologico">
+                        <span class="hora-nota">20:30</span>
+                        <p class="texto-cronologico">La Provincia impulsa el Plan de Gestión del Riesgo Climático para dar respuesta a fenómenos extremos</p>
+                    </div>
+                    <div class="item-cronologico">
+                        <span class="hora-nota">19:25</span>
+                        <p class="texto-cronologico">Gimnasia homenajea a 12 socios honorarios en un nuevo reconocimiento a víctimas del terrorismo de Estado</p>
+                    </div>
+                </div>
+            </aside>
+
+        </div>
+    </section>
+
+    <!-- BLOQUE 3: TRIPLE FILA (Alfano, Tolosa, Colapinto) -->
+    <section class="bloque-fila-triple">
+        <div class="contenedor-restringido grilla-tres-iguales">
+            <article class="tarjeta-secundaria">
+                <img src="encaida.png" alt="Darío Alfano">
+                <h3 class="titular-corto">
+                    <span class="destacado-celeste">En caída.</span> Darío Alfano, el titular del Sindicato de Trabajadores Municipales de La Plata que pierde peso político
+                </h3>
+                <p class="autor-nota">Por <strong>0221</strong></p>
+            </article>
+            <article class="tarjeta-secundaria">
+                <img src="presunto.png" alt="Policía en Tolosa">
+                <h3 class="titular-corto">
+                    <span class="destacado-celeste">Presunto robo y dos disparos.</span> Avanza la investigación por la muerte de un ladrón en manos de un policía en Tolosa
+                </h3>
+                <p class="autor-nota">Por <strong>0221</strong></p>
+            </article>
+            <article class="tarjeta-secundaria">
+                <img src="paso.png" alt="Franco Colapinto">
+                <h3 class="titular-corto">
+                    <span class="destacado-celeste">Paso en falso.</span> En una carrera accidentada, Franco Colapinto no tuvo una buena performance y terminó 14º
+                </h3>
+                <p class="autor-nota">Por <strong>0221</strong></p>
+            </article>
+        </div>
+    </section>
+
+    <!-- BLOQUE 4: BANNER ANCHO DESTACADO (Tan Biónica) -->
+    <section class="bloque-banner-ancho">
+        <div class="contenedor-restringido">
+            <article class="caja-foto-principal height-banner">
+                <img src="tanbio.png" alt="Tan Biónica en La Plata">
+                <div class="texto-sobre-foto">
+                    <h2 class="titular-grande">
+                        <span class="destacado-celeste">Tan Biónica.</span> Lanzó las últimas entradas para su show en La Plata, en el Estadio UNO, tras el éxito de su nuevo disco
+                    </h2>
+                    <p class="autor-nota">Por <strong>0221</strong></p>
+                </div>
+            </article>
+        </div>
+    </section>
+
+    <!-- BLOQUE 5: MÁS RECIENTES INFERIOR -->
+    <section class="bloque-mas-recientes-v2">
+        <div class="contenedor-restringido">
+            <h2 class="titulo-divisor-linea">Más recientes</h2>
+            <div class="grilla-tres-iguales">
+                <article class="tarjeta-secundaria">
+                    <img src="video.png" alt="Verón y Messi">
+                    <h3 class="titular-corto">
+                        <span class="destacado-celeste">Video.</span> Gudjohnsen, la conexión inesperada que lo une a Juan Sebastián Verón y Lionel Messi
+                    </h3>
+                    <p class="autor-nota">Por <strong>0221</strong></p>
+                </article>
+                <article class="tarjeta-secundaria">
+                    <img src="corre.png" alt="Kit Media Maratón">
+                    <h3 class="titular-corto">
+                        <span class="destacado-celeste">Atención corredores.</span> ¿Cuándo y dónde retirar el kit de la Media Maratón de La Plata?
+                    </h3>
+                    <p class="autor-nota">Por <strong>0221</strong></p>
+                </article>
+                <article class="tarjeta-secundaria">
+                    <img src="messi.png" alt="Messi Mundial">
+                    <h3 class="titular-corto">
+                        <span class="destacado-celeste">Minuto a minuto.</span> Messi habló a corazón abierto y encendió la ilusión antes del debut en el Mundial 2026
+                    </h3>
+                    <p class="autor-nota">Por <strong>0221</strong></p>
+                </article>
+            </div>
+        </div>
+    </section>
+
+    <!-- FOOTER INSTITUCIONAL -->
+    <footer class="footer-principal">
+        <div class="contenedor-restringido">
+            
+            <div class="grilla-footer">
+                <!-- Columnas de Secciones -->
+                <div class="col-footer-links">
+                    <h4>Secciones</h4>
+                    <div class="sub-links-footer">
+                        <div>
+                            <a href="#">Mi zona</a>
+                            <a href="#">Policiales</a>
+                            <a href="#">Nacional</a>
+                            <a href="#">Universidad</a>
+                        </div>
+                        <div>
+                            <a href="#">Deportes</a>
+                            <a href="#">Internacional</a>
+                            <a href="#">Entretenimiento</a>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Columna Contactos -->
+                <div class="col-footer-links">
+                    <h4>Contactos</h4>
+                    <a href="mailto:redaccion@0221.com.ar">redaccion@0221.com.ar</a>
+                    <a href="mailto:comercial@0221.com.ar">comercial@0221.com.ar</a>
+                    <a href="#">RSS</a>
+                </div>
+
+                <!-- Columna Institucional -->
+                <div class="col-footer-links">
+                    <h4>Institucional</h4>
+                    <a href="#">Términos y condiciones</a>
+                    <a href="#">Política de privacidad</a>
+                    <a href="#">Directrices IA</a>
+                </div>
+
+                <!-- Columna Logo y Redes -->
+                <div class="col-footer-derecha">
+                    <img src="0221.png" alt="0221 Logo Footer" class="logo-footer">
+                    <div class="iconos-redes">
+                        <!-- Marcadores para las redes sociales -->
+                        <a href="#" class="icono-social">Instagram</a>
+                        <a href="#" class="icono-social">Facebook</a>
+                        <a href="#" class="icono-social">X</a>
+                        <a href="#" class="icono-social">YouTube</a>
+                        <a href="#" class="icono-social">LinkedIn</a>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Logos de asociaciones (ADEPA, etc) -->
+        <div class="linea-logos-organizaciones">
+    <img src="adepa.png" alt="ADEPA">
+    <img src="aglp.png" alt="AGLP">
+    <img src="dosalcubo.png" alt="Dos Al Cubo">
+</div>
+
+            <!-- Datos Legales Inferiores -->
+            <div class="copyright-footer">
+                <p><strong>Editor responsable:</strong> Carlos E. Marino • <strong>Edición Nº:</strong> 2982, 18 de junio de 2026 • Calle 49 Nº 609, La Plata</p>
+                <p class="reserva-derechos">@ Copyright 0221.com.ar 2026. Todos los derechos reservados.</p>
+            </div>
+
+        </div>
+    </footer>
+
+</body>
+</html>
